@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Регистрация - Мемориал Сервис</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <div class="logo-text">
+                Мемориал Сервис
+                <small>похоронное бюро</small>
+            </div>
+        </div>
+        <div class="header-slogan">Круглосуточная поддержка • Работаем с 2010 года</div>
+    </header>
+
+    <div class="main-layout">
+        <nav class="vertical-menu">
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="register.html" class="nav-btn active">Регистрация</a>
+            <a href="login.html" class="nav-btn">Авторизация</a>
+            <a href="dashboard.html" class="nav-btn">Мои заявки</a>
+        </nav>
+
+        <main class="content-area">
+            <h1>Регистрация нового пользователя</h1>
+            <p class="form-description">Все поля обязательны для заполнения</p>
+            
+            <form id="registerForm">
+                <div class="form-group">
+                    <label>Логин (уникальный)</label>
+                    <input type="text" id="regLogin" required placeholder="придумайте логин">
+                    <small class="input-hint">Только латиница и цифры</small>
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" id="regPass" required placeholder="минимум 3 символа">
+                </div>
+                <div class="form-group">
+                    <label>ФИО</label>
+                    <input type="text" id="regFio" required placeholder="Иванов Иван Иванович">
+                </div>
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" id="regPhone" required placeholder="+7 (XXX) XXX-XX-XX">
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="regEmail" required placeholder="mail@example.com">
+                </div>
+                <button type="submit" class="btn-primary">Зарегистрироваться</button>
+            </form>
+            
+            <div class="form-footer">
+                <p>Уже есть аккаунт? <a href="login.html">Войти в систему</a></p>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Мемориал Сервис | Лицензия №12345 | Забота о близких | Нальчик, ул. Ритуальная, 1</p>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

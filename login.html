@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Авторизация - Мемориал Сервис</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-container">
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon"></div>
+            <div class="logo-text">
+                Мемориал Сервис
+                <small>похоронное бюро</small>
+            </div>
+        </div>
+        <div class="header-slogan">Круглосуточная поддержка • Работаем с 2010 года</div>
+    </header>
+
+    <div class="main-layout">
+        <nav class="vertical-menu">
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="register.html" class="nav-btn">Регистрация</a>
+            <a href="login.html" class="nav-btn active">Авторизация</a>
+            <a href="dashboard.html" class="nav-btn">Мои заявки</a>
+        </nav>
+
+        <main class="content-area">
+            <h1>Вход в систему</h1>
+            
+            <div class="info-box">
+                <strong>Тестовые данные:</strong> логин <code>admin</code>, пароль <code>1234</code>
+            </div>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Логин</label>
+                    <input type="text" id="loginLogin" required placeholder="введите логин">
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <input type="password" id="loginPassword" required placeholder="введите пароль">
+                </div>
+                <button type="submit" class="btn-primary">Войти</button>
+            </form>
+            
+            <div class="form-footer">
+                <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 Мемориал Сервис | Лицензия №12345 | Забота о близких | Нальчик, ул. Ритуальная, 1</p>
+    </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
